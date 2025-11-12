@@ -1,3 +1,5 @@
+修改了https://github.com/SpicyMarinara/rpg-companion-sillytavern 原项目的代码，加了个修改提示词的功能。
+
 # RPG Companion Extension for SillyTavern
 
 An immersive RPG extension for browsers that tracks character stats, scene information, and character thoughts in a beautiful, customizable UI panel. All automated! Works with any preset. Choose between Together or Separate generation modes for context and generation control.
