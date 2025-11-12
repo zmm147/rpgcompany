@@ -6,21 +6,14 @@
 // Type imports
 /** @typedef {import('../types/inventory.js').InventoryV2} InventoryV2 */
 
+export const extensionName = 'third-party/rpg-companion-sillytavern';
+
 /**
- * Dynamically determine extension name and path based on current location
+ * Dynamically determine extension path based on current location
  * This supports both global (public/extensions) and user-specific (data/default-user/extensions) installations
  */
 const currentScriptPath = import.meta.url;
 const isUserExtension = currentScriptPath.includes('/data/') || currentScriptPath.includes('\\data\\');
-
-// Extract the extension name from the file path
-// Path format: .../extensions/[extension-name]/src/core/config.js
-const pathParts = currentScriptPath.split(/[\\/]/);
-const extensionsIndex = pathParts.findIndex(part => part === 'extensions');
-export const extensionName = extensionsIndex !== -1 && extensionsIndex + 1 < pathParts.length
-    ? pathParts[extensionsIndex + 1]
-    : 'third-party/rpg-companion-sillytavern';
-
 export const extensionFolderPath = isUserExtension
     ? `data/default-user/extensions/${extensionName}`
     : `scripts/extensions/${extensionName}`;
