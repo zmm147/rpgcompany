@@ -18,8 +18,7 @@ import {
 } from './state.js';
 import { migrateInventory } from '../utils/migration.js';
 import { validateStoredInventory, cleanItemString } from '../utils/security.js';
-
-const extensionName = 'third-party/rpg-companion-sillytavern';
+import { extensionName } from './config.js';
 
 /**
  * Validates extension settings structure
